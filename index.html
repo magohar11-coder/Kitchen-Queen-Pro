@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Recipe Key - V47 Full Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --header-dark: #800040; 
+            --header-light: #ffd700; 
+            --accent-red: #d32f2f; 
+            --bg-light: #fff5f5; 
+            --border-color: #ddd;
+            --online-blue: #1a73e8;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #fce4ec; 
+            margin: 0; padding: 0;
+            display: block;
+        }
+
+        #app-container {
+            background-color: #ffffff; 
+            width: 100%;           
+            max-width: 500px;       
+            margin: 20px auto;      
+            border-radius: 35px;    
+            border: 8px solid #333; 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3); 
+            display: flex; 
+            flex-direction: column;
+            overflow: hidden;       
+            position: relative;
+        }
+
+        #header-area {
+            background: linear-gradient(135deg, #800040 0%, #d4145a 50%, #800040 100%);
+            padding: 30px 15px;
+            text-align: center;
+            color: white;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .chef-circle {
+            width: 85px;
+            height: 85px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 55px;
+            margin: 0 auto 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        #header-area h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 42px;
+            margin: 5px 0;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .content-wrapper { padding: 15px; flex-grow: 1; }
+        .menu-container { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+        .tab-row { display: flex; justify-content: space-between; gap: 5px; flex-wrap: wrap; }
+        
+        .tab-btn { 
+            flex: 1; min-width: 80px; padding: 12px 5px; cursor: pointer; border: 1px solid var(--border-color); 
+            background: #fff; font-size: 0.85em; border-radius: 10px; font-weight: bold;
+        }
+        .tab-btn.active { background: #d4145a; color: white; border-color: #d4145a; }
+        .utility-btn { background: #fff8e1; }
+        .security-btn { background: #e8f5e9; color: #2e7d32; }
+
+        .section { display: none; animation: fadeIn 0.3s; }
+        .section.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        input[type="text"], textarea { 
+            width: 100%; padding: 15px; border: 1px solid var(--border-color); 
+            border-radius: 10px; margin-bottom: 12px; font-size: 16px; 
+            color: #000; 
+        }
+
+        button.main-btn { 
+            background-color: var(--accent-red); color: white; border: none; 
+            padding: 16px; width: 100%; border-radius: 10px; cursor: pointer; font-weight: bold; font-size: 1.1em;
+        }
+
+        .online-btn { background-color: var(--online-blue) !important; margin-top: 5px; }
+        .whatsapp-btn { background-color: #25D366; margin-top: 10px; display: none; }
+
+        .recipe-item-container { 
+            display: flex; align-items: center; background: #fff; 
+            border-radius: 12px; margin-bottom: 10px; border: 1px solid #eee; 
+            overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .recipe-list-item { flex-grow: 1; padding: 18px; cursor: pointer; font-weight: 600; color: #333; }
+        .action-btn { border: none; padding: 18px; cursor: pointer; font-size: 1.2em; }
+        .edit-btn { background: #e3f2fd; color: #1a73e8; border-left: 1px solid #eee; }
+        .del-btn { background: #ffeded; color: #d93025; border-left: 1px solid #eee; }
+        .secure-card { background: #fff; border: 1px solid #eee; padding: 15px; border-radius: 12px; margin-bottom: 15px; color: #000; }
+        
+        .guide-text { color: #000 !important; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    <div id="app-container">
+        <div id="header-area">
+            <div class="chef-circle">👩‍🍳</div>
+            <h1>Kitchen Queen Pro</h1>
+            <div class="header-tagline">
+                <b><font color="yellow"><font size="6.5">🍽️ Be a Kitchen Queen 🍽️</font></b><br>
+                <b><i><font size="4">Impress Your Husband and Family with the Magic of Your Hands</font></i></b>
+                <p><b><font size="5"><font color="white">Powered By M.A.Gohar</font></font></b></p>
+            </div>
+        </div>
+
+        <marquee direction="left" scrollamount="10" style="background: #fff; padding: 10px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee;">
+            <span style="font-size: 40px; margin-right: 30px;"><b><i><font color="purple">Thank You For Using This App Turning Culinary Dreams into Reality 🍗    🍛   🍕    🍔    🥘   🍜    🍰    🌮  </span></font></b></i>
+            <span style="font-size: 20px; font-weight: bold; color: #d4145a;"> Win Hearts with Every Dish!</span>
+        </marquee>
+
+        <div class="content-wrapper">
+            <div style="display: flex; gap: 5px; margin-bottom: 15px;">
+                <input type="text" id="global-search-input" placeholder="Search Yummy Recipes Online... 🍕" style="margin-bottom:0; flex: 2;">
+                <button onclick="onlineSearch()" style="background: var(--online-blue); color:white; border:none; border-radius:10px; padding:0 15px; cursor:pointer; font-weight:bold;">🔎 Search</button>
+            </div>
+
+            <div class="menu-container">
+                <div class="tab-row">
+                    <button class="tab-btn active" onclick="handleClick('inbuilt', event)">⭐ Special</button>
+                    <button class="tab-btn" onclick="handleClick('save', event)">➕ Save</button>
+                    <button class="tab-btn" onclick="handleClick('list', event)">🗒️ My List</button>
+                    <button class="tab-btn" onclick="handleClick('view', event)">🔎 View</button>
+                </div>
+                <div class="tab-row" style="margin-top:5px;">
+                    <button class="tab-btn utility-btn" onclick="handleClick('note', event)">📝 Note Pad</button>
+                    <button class="tab-btn utility-btn" onclick="handleClick('help', event)">❓ Help</button>
+                    <button class="tab-btn security-btn" onclick="handleClick('security', event)">🛡 Privacy & Security</button>
+                </div>
+            </div>
+
+            <div id="inbuilt-section" class="section active">
+                <h3 style="color: #800040; border-bottom: 2px solid #ffd700; padding-bottom: 5px;">⭐ Master Collection 🤤</h3>
+                <div id="inbuilt-list-container"></div>
+            </div>
+
+            <div id="save-section" class="section">
+                <h3><font color="purple">Add New Recipe ✍️</h3></font>
+                <input type="text" id="recipe-name-save" placeholder="Dish Name (e.g. Shahi Paneer 🍛)">
+                <textarea id="recipe-details" style="height:300px;" placeholder="Write ingredients & secret steps here... 👩‍🍳"></textarea>
+                <button class="main-btn" onclick="saveRecipe()">SAVE PERMANENTLY 💾</button>
+            </div>
+
+            <div id="list-section" class="section">
+                <h3><font color="purple">My Custom Recipes 📖</h3></font>
+                <div id="recipe-list-container"></div>
+            </div>
+
+            <div id="view-section" class="section">
+                <input type="text" id="recipe-name-view" oninput="viewRecipe()" placeholder="Type recipe name... 🔍">
+                <button class="main-btn online-btn" onclick="onlineSearchFromView()">WEB SEARCH VIDEO 🎥</button>
+                <div id="view-output" style="background:#fff; padding:20px; border-radius:15px; border:1px solid #ddd; margin-top:15px;">
+                    <p id="recipe-content" style="white-space: pre-wrap; line-height:1.7; color:#000; font-size: 1.05em;">Your delicious method will appear here... 🥘</p>
+                    <button id="whatsapp-btn" class="main-btn whatsapp-btn" onclick="shareWhatsApp()">📲 Share Recipe on WhatsApp friends</button>
+                </div>
+            </div>
+
+            <div id="note-section" class="section">
+                <h3 style="color:#000;">Shopping Note Pad 🛒</h3>
+                <p class="guide-text">Yahan aap apne ghar ka rashan ya zaruri saman ki list bana sakte hain. Ye hamesha save rahega.</p>
+                <textarea id="quick-note-input" style="height:250px; color:#000;" placeholder="1. Milk 2. Sugar... 📝"></textarea>
+                <button class="main-btn" style="background: #fb8c00;" onclick="saveNote()">SAVE NOTE 📌</button>
+            </div>
+
+            <div id="help-section" class="section">
+                <div class="secure-card" style="border-left: 5px solid #fb8c00;">
+                    <h3 style="color:#000;">📖 User Guide (Madad)</h3>
+                    <div class="guide-text">
+                        <p>• <b>Special Tab:</b> Inbuilt tasty recipes ki list.</p>
+                        <p>• <b>Save Tab:</b> Apni recipes hamesha ke liye save karein.</p>
+                        <p>• <b>My List:</b> Aapki save ki hui recipes edit/delete karein.</p>
+                        <p>• <b>View Tab:</b> Detail mein padhne aur WhatsApp per Friend ko share karne ke liye.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="security-section" class="section">
+                <div class="secure-card" style="border-left: 5px solid #2e7d32; background: #f1f8e9;">
+                    <h3 style="color:#000;">🛡️ Privacy & Security Guide</h3>
+                    <div class="guide-text">
+                        <p>• <b>Safe:</b>Zero Data Leak: Your recipes and notes are never sent to any server; they stay strictly on your device.</p>
+                        <p>• <b>Offline:</b> Offline Access: This application works completely offline, ensuring your data is never exposed to the internet.</p>
+                        <p>• <b>Private:</b> No Permissions: We do not request access to your photos, contacts, or location, making this app 100% safe.
+                        Local Storage: All your personal culinary secrets are stored in your phone's internal storage only.</p>
+                   <p>डाटा की पूर्ण सुरक्षा: आपकी रेसिपी और नोट्स किसी भी सर्वर पर नहीं भेजे जाते; वे केवल आपके फोन में सुरक्षित रहते हैं।
+                   ऑफलाइन एक्सेस: यह ऐप पूरी तरह से ऑफलाइन काम करता है, जिससे आपका डाटा इंटरनेट पर कभी लीक नहीं होता।
+                   कोई अनुमति नहीं: हम आपके फोटो, कॉन्टैक्ट या लोकेशन का एक्सेस नहीं मांगते, जो इस ऐप को 100% सुरक्षित बनाता है।</p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const RECIPE_PREFIX = "RK_RECIPE_";
+        const NOTE_KEY = "RK_QUICK_NOTE";
+
+        const defaultRecipes = {
+            "CHICKEN BIRYANI 🍛": "🍚 HYDERABADI CHICKEN BIRYANI\n\nINGREDIENTS:\n- 500g Chicken, 2 cup Basmati Rice\n- 1 cup Dahi, Adrak-Lehsun paste\n- Fried Pyaz, Pudina, Dhaniya, Biryani Masala\n\nMETHOD:\n1. Chicken ko dahi aur masalon ke saath 1 ghanta marinate karein.\n2. Chawal ko khade masalon ke saath 70% paka lein.\n3. Bartan mein chicken aur chawal ki layers lagayein.\n4. Upar se pudina aur ghee dalkar 20 min dum par pakayein.\n5. Raite ke saath garma-garam serve karein!",
+            
+            "SHAHI PANEER 🧀": "🧀 SHAHI PANEER\n\nINGREDIENTS:\n- 250g Paneer, 2 Pyaz paste, 3 Tamatar puree\n- 1/2 cup Cream, Kaju paste, Butter, Masale\n\nMETHOD:\n1. Butter mein pyaz paste ko golden hone tak bhune.\n2. Tamatar puree aur kaju paste dalkar tel chhootne tak pakayein.\n3. Masale aur thoda pani dalkar gravy banayein.\n4. Paneer cubes dalein aur 5 min pakayein.\n5. Last mein cream aur kasuri methi dalkar serve karein.",
+            
+            "CHICKEN LOLLIPOP 🍗": "🍗 CRISPY CHICKEN LOLLIPOP\n\nINGREDIENTS:\n- 10 Chicken Lollipops, Cornflour, Maida\n- Anda, Ginger-Garlic paste, Red Chili paste\n\nMETHOD:\n1. Chicken ko namak aur ginger-garlic paste se marinate karein.\n2. Cornflour, maida aur ande ka gadha batter banayein.\n3. Lollipops ko batter mein dip karke deep fry karein.\n4. Schezwan chutney ke saath enjoy karein!",
+            
+            "ALOO POHA 🥣": "🥣 INDORI ALOO POHA\n\nINGREDIENTS:\n- 2 cup Poha, 1 Aloo (small cubes), Pyaz, Rai\n- Mungfali, Haldi, Kadhi patta, Nimbu\n\nMETHOD:\n1. Poha dho kar 5 min chhod dein.\n2. Tel mein rai, mungfali aur aloo ko fry karein.\n3. Pyaz aur haldi dalkar poha mix karein.\n4. Dhimi aanch par 2 min steam hone dein.\n5. Nimbu aur sev dalkar serve karein.",
+            
+            "CHILI POTATO 🍟": "🍟 CHILI POTATO\n\nINGREDIENTS:\n- Aloo fingers, Cornflour, Shimla mirch, Pyaz\n- Soy sauce, Chili sauce, Garlic, Honey\n\nMETHOD:\n1. Aloo ko cornflour mein coat karke fry karein.\n2. Pan mein lahsun aur vegies ko saute karein.\n3. Saare sauces aur honey mix karein.\n4. Fried aloo dalkar achhe se toss karein aur serve karein.",
+            
+            "TIKKI FRANKIE 🌯": "🌯 BOMBAY TIKKI FRANKIE\n\nMETHOD:\n1. Aloo tikki banakar fry kar lein.\n2. Roti par hari chutney aur thoda masala failayein.\n3. Tikki, pyaz aur vinegar wali mirch rakhein.\n4. Roll karke butter mein sek lein.",
+            
+            "DAHI PARATHA 🥞": "🥞 SPECIAL DAHI PARATHA\n\nMETHOD:\n1. Atte mein dahi, namak, aur ajwain dalkar naram goondh lein.\n2. Paratha bel kar dono taraf ghee lagakar senkein.\n3. Ye paratha bahut naram aur tasty banta hai!"
+        };
+
+        function onlineSearch() {
+            const query = document.getElementById('global-search-input').value.trim();
+            if(query) window.open(`https://www.google.com/search?q=${encodeURIComponent(query + " recipe")}`, '_blank');
+        }
+
+        function onlineSearchFromView() {
+            const query = document.getElementById('recipe-name-view').value.trim();
+            if(query) window.open(`https://www.youtube.com/results?search_query=${encodeURIComponent(query + " recipe")}`, '_blank');
+        }
+
+        function handleClick(tab, e) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(tab + '-section').classList.add('active');
+            if(e) e.target.classList.add('active');
+            if(tab === 'inbuilt') loadInbuilt();
+            if(tab === 'list') loadCustom();
+        }
+
+        function saveRecipe() {
+            const name = document.getElementById('recipe-name-save').value.trim().toUpperCase();
+            const details = document.getElementById('recipe-details').value.trim();
+            if(!name || !details) return alert("Details fill karein!");
+            localStorage.setItem(RECIPE_PREFIX + name, details);
+            alert("✅ Recipe Saved!");
+            document.getElementById('recipe-name-save').value = "";
+            document.getElementById('recipe-details').value = "";
+            handleClick('list');
+        }
+
+        function loadInbuilt() {
+            const container = document.getElementById('inbuilt-list-container');
+            container.innerHTML = "";
+            Object.keys(defaultRecipes).forEach(name => {
+                container.innerHTML += `<div class="recipe-item-container"><div class="recipe-list-item" onclick="quickView('${name}')">${name}</div></div>`;
+            });
+        }
+
+        function loadCustom() {
+            const container = document.getElementById('recipe-list-container');
+            container.innerHTML = "";
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (key && key.startsWith(RECIPE_PREFIX)) {
+                    const dish = key.replace(RECIPE_PREFIX, "");
+                    if(!defaultRecipes[dish]) {
+                        container.innerHTML += `
+                            <div class="recipe-item-container">
+                                <div class="recipe-list-item" onclick="quickView('${dish}')">🥘 ${dish}</div>
+                                <button class="action-btn edit-btn" onclick="editRecipe('${dish}')">✏️</button>
+                                <button class="action-btn del-btn" onclick="deleteRec('${key}')">🗑️</button>
+                            </div>`;
+                    }
+                }
+            }
+        }
+
+        function viewRecipe() {
+            const nameInput = document.getElementById('recipe-name-view').value.trim().toUpperCase();
+            let content = null;
+            for (let key in defaultRecipes) {
+                if (key.includes(nameInput) && nameInput !== "") {
+                    content = defaultRecipes[key];
+                    break;
+                }
+            }
+            if(!content) content = localStorage.getItem(RECIPE_PREFIX + nameInput);
+            const waBtn = document.getElementById('whatsapp-btn');
+            if(content) {
+                document.getElementById('recipe-content').innerText = content;
+                waBtn.style.display = "block";
+            } else {
+                document.getElementById('recipe-content').innerText = "Dish ka naam likhein... 🥘";
+                waBtn.style.display = "none";
+            }
+        }
+
+        function editRecipe(name) {
+            const details = localStorage.getItem(RECIPE_PREFIX + name);
+            document.getElementById('recipe-name-save').value = name;
+            document.getElementById('recipe-details').value = details;
+            handleClick('save');
+        }
+
+        function shareWhatsApp() {
+            const name = document.getElementById('recipe-name-view').value;
+            const content = document.getElementById('recipe-content').innerText;
+            const text = `*Dish: ${name}*\n\n${content}\n\n_Shared By Smart Kitchen App Powered By M.A.Gohar_`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        function deleteRec(key) { if(confirm("Delete karke hi manoge?")) { localStorage.removeItem(key); loadCustom(); } }
+        
+        function quickView(name) { 
+            const cleanName = name.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27ff]/g, "").trim();
+            document.getElementById('recipe-name-view').value = cleanName; 
+            handleClick('view'); 
+            viewRecipe(); 
+        }
+
+        function saveNote() { localStorage.setItem(NOTE_KEY, document.getElementById('quick-note-input').value); alert("Note Saved!"); }
+
+        window.onload = () => { 
+            loadInbuilt(); 
+            document.getElementById('quick-note-input').value = localStorage.getItem(NOTE_KEY) || ""; 
+        };
+    </script>
+</body>
+</html>
